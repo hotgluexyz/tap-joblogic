@@ -19,3 +19,12 @@ class JoblogicAuthenticator(OAuthAuthenticator):
             "client_secret": self.client_secret,
             "scope": "JL.Api",
         }
+
+    @override
+    def update_access_token(self) -> None:
+        """Request a token directly from Joblogic.
+
+        Client credentials have no refresh token for Hotglue to manage, and
+        Hotglue's token API only serves linked connectors, not this source.
+        """
+        self.update_access_token_locally()
