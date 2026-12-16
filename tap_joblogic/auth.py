@@ -2,12 +2,11 @@
 
 from __future__ import annotations
 
-from hotglue_singer_sdk.authenticators import OAuthAuthenticator, SingletonMeta
+from hotglue_singer_sdk.authenticators import OAuthAuthenticator
 from typing_extensions import override
 
 
-# The SingletonMeta metaclass makes your streams reuse the same authenticator instance.
-class JoblogicAuthenticator(OAuthAuthenticator, metaclass=SingletonMeta):
+class JoblogicAuthenticator(OAuthAuthenticator):
     """Client-credentials authenticator for the Joblogic identity server."""
 
     @override

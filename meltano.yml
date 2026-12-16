@@ -43,9 +43,16 @@ plugins:
       label: API URL
       description: Base URL for the Joblogic API
 
-    # TODO: Declare required settings here:
+    - name: tenant_id
+      label: Tenant ID
+      description: Joblogic tenant GUID
+
+    - name: token_url
+      label: Token URL
+      description: Joblogic identity server token endpoint
+
     settings_group_validation:
-    - [client_id, client_secret]
+    - [client_id, client_secret, tenant_id]
 
     # TODO: Declare default configuration values here:
     config:

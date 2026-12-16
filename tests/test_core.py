@@ -9,9 +9,9 @@ from tap_joblogic.tap import TapJoblogic
 
 SAMPLE_CONFIG = {
     "start_date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d"),
-    # TODO: Initialize minimal tap config
     "client_id": "placeholder",
     "client_secret": "placeholder",
+    "tenant_id": "00000000-0000-0000-0000-000000000000",
 }
 
 # _test_stream_connections makes live HTTP calls; excluded by default.

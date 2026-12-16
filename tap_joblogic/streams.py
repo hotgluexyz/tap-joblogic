@@ -98,7 +98,7 @@ class CustomersStream(JoblogicStream):
                         th.Property("MethodOfPayment", I),
                     ),
                 ),
-                th.Property("AccountManager", S),
+                th.Property("AccountManager", I),
                 th.Property("Active", B),
             ),
         ),
