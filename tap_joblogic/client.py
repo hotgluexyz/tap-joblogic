@@ -91,4 +91,3 @@ class JoblogicStream(RESTStream):
             return response
 
         return self.request_decorator(call)().json()
-

@@ -15,7 +15,8 @@ exclude = [
 
 [lint]
 extend-select = ["C901"]
-ignore = ["E731"]
+# Singer SDK streams declare keys, schemas and request bodies as class attributes.
+ignore = ["E731", "RUF012"]
 
 [lint.mccabe]
 max-complexity = 12
